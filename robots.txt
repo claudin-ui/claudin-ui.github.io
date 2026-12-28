@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://claudin-ui.github.io/sitemap.xml

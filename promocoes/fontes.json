@@ -1,0 +1,434 @@
+{
+ "instagram": [
+  {
+   "conta": "humana_secondhand_pt",
+   "lojas": [
+    "humana-*"
+   ]
+  },
+  {
+   "conta": "kidtokidportugal",
+   "lojas": [
+    "kid-*"
+   ]
+  },
+  {
+   "conta": "aoutrafacedalua",
+   "lojas": [
+    "outra-face"
+   ]
+  },
+  {
+   "conta": "aliceinwonderlandvintage",
+   "lojas": [
+    "alice"
+   ]
+  },
+  {
+   "conta": "amor.fati.lisbon",
+   "lojas": [
+    "amor-fati"
+   ]
+  },
+  {
+   "conta": "arquivosvintage",
+   "lojas": [
+    "arquivos",
+    "aq2"
+   ]
+  },
+  {
+   "conta": "as.de.espadas",
+   "lojas": [
+    "as-*"
+   ]
+  },
+  {
+   "conta": "boudoir_thrifts",
+   "lojas": [
+    "boudoir"
+   ]
+  },
+  {
+   "conta": "carmo.vintage",
+   "lojas": [
+    "carmo-vintage"
+   ]
+  },
+  {
+   "conta": "curatedbymaria",
+   "lojas": [
+    "curated"
+   ]
+  },
+  {
+   "conta": "dona.ajuda",
+   "lojas": [
+    "dona-ajuda"
+   ]
+  },
+  {
+   "conta": "malala.vintage.lisboa",
+   "lojas": [
+    "malala"
+   ]
+  },
+  {
+   "conta": "mess.vntg",
+   "lojas": [
+    "mess"
+   ]
+  },
+  {
+   "conta": "newjestervintageforman",
+   "lojas": [
+    "newjester"
+   ]
+  },
+  {
+   "conta": "odacieuse_pt",
+   "lojas": [
+    "odacieuse"
+   ]
+  },
+  {
+   "conta": "popclosetofficial",
+   "lojas": [
+    "pop-closet"
+   ]
+  },
+  {
+   "conta": "refuse_shop",
+   "lojas": [
+    "refuse"
+   ]
+  },
+  {
+   "conta": "retrocitylisboa",
+   "lojas": [
+    "retro-city"
+   ]
+  },
+  {
+   "conta": "reuse_2nd_hand_creative_shop",
+   "lojas": [
+    "reuse"
+   ]
+  },
+  {
+   "conta": "rozza_vintage",
+   "lojas": [
+    "rozza"
+   ]
+  },
+  {
+   "conta": "coquetaportugal",
+   "lojas": [
+    "coqueta"
+   ]
+  },
+  {
+   "conta": "sonsofthesilent",
+   "lojas": [
+    "sons"
+   ]
+  },
+  {
+   "conta": "third_thrift_store",
+   "lojas": [
+    "third"
+   ]
+  },
+  {
+   "conta": "tradingpost_saobento",
+   "lojas": [
+    "trading-post"
+   ]
+  },
+  {
+   "conta": "unagi.vintage",
+   "lojas": [
+    "unagi"
+   ]
+  },
+  {
+   "conta": "av_awesomevintage",
+   "lojas": [
+    "awesome"
+   ]
+  },
+  {
+   "conta": "piri.second.hand",
+   "lojas": [
+    "piri"
+   ]
+  }
+ ],
+ "sites": [
+  {
+   "url": "https://aoutrafacedalua.com/",
+   "lojas": [
+    "outra-face"
+   ]
+  },
+  {
+   "url": "https://curatedbymaria.com/",
+   "lojas": [
+    "curated"
+   ]
+  },
+  {
+   "url": "https://xcloset.pt/",
+   "lojas": [
+    "xcloset"
+   ]
+  },
+  {
+   "url": "https://aliceinwonderlandvintage.com/",
+   "lojas": [
+    "alice"
+   ]
+  },
+  {
+   "url": "https://donaajuda.pt/",
+   "lojas": [
+    "dona-ajuda"
+   ]
+  },
+  {
+   "url": "https://www.bigcloset.pt/",
+   "lojas": [
+    "big-closet"
+   ]
+  },
+  {
+   "url": "https://www.kidtokid.pt/",
+   "lojas": [
+    "kid-*"
+   ]
+  }
+ ],
+ "feeds": [
+  {
+   "nome": "NiT",
+   "url": "https://www.nit.pt/tag/humana/feed"
+  },
+  {
+   "nome": "NiT",
+   "url": "https://www.nit.pt/tag/roupa-em-segunda-mao/feed"
+  },
+  {
+   "nome": "Humana",
+   "url": "https://www.humana-portugal.org/feed/",
+   "lojas": [
+    "humana-*"
+   ]
+  }
+ ],
+ "nomes": [
+  {
+   "nome": "Humana",
+   "lojas": [
+    "humana-*"
+   ]
+  },
+  {
+   "nome": "Kid to Kid",
+   "lojas": [
+    "kid-*"
+   ]
+  },
+  {
+   "nome": "Second Chance",
+   "lojas": [
+    "remar-*"
+   ]
+  },
+  {
+   "nome": "Outra Face da Lua",
+   "lojas": [
+    "outra-face"
+   ]
+  },
+  {
+   "nome": "Amor Fati",
+   "lojas": [
+    "amor-fati"
+   ]
+  },
+  {
+   "nome": "Arquívos",
+   "lojas": [
+    "arquivos"
+   ]
+  },
+  {
+   "nome": "Ás de Espadas",
+   "lojas": [
+    "as-*"
+   ]
+  },
+  {
+   "nome": "Big Closet",
+   "lojas": [
+    "big-closet"
+   ]
+  },
+  {
+   "nome": "Carmo Vintage",
+   "lojas": [
+    "carmo-vintage"
+   ]
+  },
+  {
+   "nome": "Curated by Maria",
+   "lojas": [
+    "curated"
+   ]
+  },
+  {
+   "nome": "DearVains",
+   "lojas": [
+    "dearvains"
+   ]
+  },
+  {
+   "nome": "Dona Ajuda",
+   "lojas": [
+    "dona-ajuda"
+   ]
+  },
+  {
+   "nome": "Heartcore",
+   "lojas": [
+    "heartcore"
+   ]
+  },
+  {
+   "nome": "Malala Vintage",
+   "lojas": [
+    "malala"
+   ]
+  },
+  {
+   "nome": "Mess Vntg",
+   "lojas": [
+    "mess"
+   ]
+  },
+  {
+   "nome": "newJester",
+   "lojas": [
+    "newjester"
+   ]
+  },
+  {
+   "nome": "Odacieuse",
+   "lojas": [
+    "odacieuse"
+   ]
+  },
+  {
+   "nome": "Oui Circular",
+   "lojas": [
+    "oui"
+   ]
+  },
+  {
+   "nome": "Paraphernalia",
+   "lojas": [
+    "paraphernalia"
+   ]
+  },
+  {
+   "nome": "Pop Closet",
+   "lojas": [
+    "pop-closet"
+   ]
+  },
+  {
+   "nome": "Pop Royale",
+   "lojas": [
+    "pop-royale"
+   ]
+  },
+  {
+   "nome": "Retro City",
+   "lojas": [
+    "retro-city"
+   ]
+  },
+  {
+   "nome": "Rozza",
+   "lojas": [
+    "rozza"
+   ]
+  },
+  {
+   "nome": "Coqueta",
+   "lojas": [
+    "coqueta"
+   ]
+  },
+  {
+   "nome": "Sons of the Silent Age",
+   "lojas": [
+    "sons"
+   ]
+  },
+  {
+   "nome": "Third Thrift",
+   "lojas": [
+    "third"
+   ]
+  },
+  {
+   "nome": "Trading Post",
+   "lojas": [
+    "trading-post"
+   ]
+  },
+  {
+   "nome": "Tropical Bairro",
+   "lojas": [
+    "tropical"
+   ]
+  },
+  {
+   "nome": "Xcloset",
+   "lojas": [
+    "xcloset"
+   ]
+  },
+  {
+   "nome": "Moss Vintage",
+   "lojas": [
+    "moss-*"
+   ]
+  },
+  {
+   "nome": "Zip Gum Boogie",
+   "lojas": [
+    "zip-gum"
+   ]
+  },
+  {
+   "nome": "Awesome Vintage",
+   "lojas": [
+    "awesome"
+   ]
+  },
+  {
+   "nome": "Piri Second Hand",
+   "lojas": [
+    "piri"
+   ]
+  },
+  {
+   "nome": "Retro Queen",
+   "lojas": [
+    "retro-queen"
+   ]
+  }
+ ]
+}

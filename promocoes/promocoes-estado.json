@@ -1,0 +1,64 @@
+{
+ "promocoes": [
+  {
+   "id": "4e0ea0e7d60b",
+   "lojas": [
+    "humana-5out",
+    "humana-reis26",
+    "humana-reis94",
+    "humana-roma",
+    "humana-maio",
+    "humana-areeiro",
+    "humana-morais",
+    "humana-tomas",
+    "humana-columbano",
+    "humana-estefania",
+    "humana-benfica",
+    "humana-loule",
+    "humana-moscavide",
+    "humana-v-reis104",
+    "humana-v-alcantara",
+    "humana-v-fanqueiros",
+    "humana-v-graca"
+   ],
+   "anunciado": "2026-11-20",
+   "onde": "noticia",
+   "nome": "NiT",
+   "link": "https://www.nit.pt/compras/lojas-e-marcas/humana-vai-ter-roupa-a-1e-durante-um-dia-os-saldos-comecam-este-fim-de-semana",
+   "ofertas": [
+    {
+     "tipo": "pct",
+     "valor": 40
+    },
+    {
+     "tipo": "pct",
+     "valor": 50
+    },
+    {
+     "tipo": "preco",
+     "valor": 1
+    },
+    {
+     "tipo": "preco",
+     "valor": 5
+    },
+    {
+     "tipo": "preco",
+     "valor": 4
+    },
+    {
+     "tipo": "preco",
+     "valor": 3
+    },
+    {
+     "tipo": "preco",
+     "valor": 2
+    }
+   ],
+   "inicio": "2026-11-21",
+   "fim": "2026-12-12",
+   "visto": "2026-12-27",
+   "ate": "2026-12-12"
+  }
+ ]
+}
